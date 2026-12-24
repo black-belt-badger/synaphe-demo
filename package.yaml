@@ -1,0 +1,26 @@
+name: synaphe-demo
+version: 0.1.0.0
+license: MIT
+github: black-belt-badger/synaphe-demo
+synopsis: Example applications for the Synaphe workflow engine
+dependencies:
+  - base >= 4.20 && < 5
+ghc-options: -Wall -Werror
+library:
+  source-dirs: src
+executables:
+  synaphe-demo:
+    main: Main.hs
+    source-dirs: app
+    dependencies:
+      - synaphe-demo
+tests:
+  synaphe-demo-spec:
+    main: Spec.hs
+    source-dirs: test
+    dependencies:
+      - synaphe-demo
+      - hspec
+      - QuickCheck
+    build-tools:
+      - hspec-discover:hspec-discover
