@@ -1,0 +1,60 @@
+cabal-version: 1.12
+
+-- This file has been generated from package.yaml by hpack version 0.39.6.
+--
+-- see: https://github.com/sol/hpack
+
+name:           synaphe-demo
+version:        0.1.0.0
+synopsis:       Example applications for the Synaphe workflow engine
+homepage:       https://github.com/black-belt-badger/synaphe-demo#readme
+bug-reports:    https://github.com/black-belt-badger/synaphe-demo/issues
+license:        MIT
+license-file:   LICENSE
+build-type:     Simple
+
+source-repository head
+  type: git
+  location: https://github.com/black-belt-badger/synaphe-demo
+
+library
+  exposed-modules:
+      Synaphe.Demo
+  other-modules:
+      Paths_synaphe_demo
+  hs-source-dirs:
+      src
+  ghc-options: -Wall -Werror
+  build-depends:
+      base >=4.20 && <5
+  default-language: Haskell2010
+
+executable synaphe-demo
+  main-is: Main.hs
+  other-modules:
+      Paths_synaphe_demo
+  hs-source-dirs:
+      app
+  ghc-options: -Wall -Werror
+  build-depends:
+      base >=4.20 && <5
+    , synaphe-demo
+  default-language: Haskell2010
+
+test-suite synaphe-demo-spec
+  type: exitcode-stdio-1.0
+  main-is: Spec.hs
+  other-modules:
+      CatalogueSpec
+      Paths_synaphe_demo
+  hs-source-dirs:
+      test
+  ghc-options: -Wall -Werror
+  build-tool-depends:
+      hspec-discover:hspec-discover
+  build-depends:
+      QuickCheck
+    , base >=4.20 && <5
+    , hspec
+    , synaphe-demo
+  default-language: Haskell2010
