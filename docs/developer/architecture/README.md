@@ -22,3 +22,7 @@ A fresh matching Begin grants dispatch. Under an immediate SQLite transaction th
 | [synaphe-demo](https://github.com/black-belt-badger/synaphe-demo) | Executables, application policy, business records and integration examples |
 
 See the [engine architecture](https://github.com/black-belt-badger/synaphe/blob/main/docs/developer/architecture/README.md) for the dependency diagrams. The verification command prints the locked package versions and Git revisions together with the demo revision.
+
+## Offline callers in the test suite
+
+The [R4 follow-up](replay-callers.md) stores a completed agent claim or filing draft under an immutable request. The workflow records one observation. The filing application separately decides whether to publish a reviewed draft against current evidence. These tests leave the bulletin CLI unchanged.

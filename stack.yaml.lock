@@ -5,15 +5,15 @@
 
 packages:
 - completed:
-    commit: bd9b4c8d0d788eae91d0a974f216bed00d169d89
+    commit: e573350d52ee4a36cca073205739bd1d38802bf7
     git: https://github.com/black-belt-badger/synaphe.git
     name: synaphe
     pantry-tree:
-      sha256: 49d8ef2e65aa123944a2a6f280f5ab5a75eb6f9c24d4e35b24fbc891c9e55d19
-      size: 33055
+      sha256: 6dd61db710b55c36caae1b8812fe95fd04b8a220a1fd6bb417e756acce1a4db5
+      size: 33878
     version: 0.8.18.0
   original:
-    commit: bd9b4c8d0d788eae91d0a974f216bed00d169d89
+    commit: e573350d52ee4a36cca073205739bd1d38802bf7
     git: https://github.com/black-belt-badger/synaphe.git
 - completed:
     commit: cece7879ab08b430ed7e52b1ca8b9d466a043563
