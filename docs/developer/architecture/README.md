@@ -1,18 +1,16 @@
 # Synaphe Demo architecture
 
-The executable lists the planned FX, local agent and EDGAR examples. It makes no network calls and runs no workflow yet.
+The agent command runs a synthetic review using three public packages pinned by Git commit in Stack. FX and EDGAR remain catalogue entries.
 
-## Planned examples
+| Owner | State and responsibility |
+| --- | --- |
+| Bounded AI loop | The application supplies the bulletin revision, lookup registry and pure validator. The script spends two model calls and one tool call. Its temporary exchange history can be discarded once the validated proposal becomes workflow input. |
+| Engine and SQLite adapter | The original draft, review signal, publish plan, request receipts, dispatch grant and acknowledgement live in the workflow database and its continuity file. Opening an existing proposal retrieves the original input. |
+| Application | The bulletin database holds a per-case authority ID, source records, demo permissions and append-only revisions. The accepted revision and its unique operation key occupy the same row. History is readable independently of the checkpoint. |
 
-| Command | Planned behaviour | Libraries |
-| --- | --- | --- |
-| `fx` | Request a quote, accept it, submit an order and record execution | Engine only |
-| `agent` | Ask local Ollama to select a tool and use its result | Engine and AI |
-| `edgar` | Fetch a filing, analyse it, pause for review, restart and publish after approval | Engine, AI and persistence |
+The CLI uses one workflow per case and document revision. The case ID, run, reviewer and fixed operation names bind its single decision slot and immutable request IDs. Persisted inputs, plans and receipts let this example reconstruct the same requests. A general host with variable requests must retain exact intents before submission.
 
-The demo owns the filing selection, approval policy, business records and action interpreters. An agent can request publication. The application must check approval before allowing that action.
-
-Exercise the crash between successful publication and recording the outcome. A checkpoint cannot establish whether the external service acted. Compare retry with receiver-side deduplication using a stable action ID.
+A fresh matching Begin grants dispatch. Under an immediate SQLite transaction the receiver checks authorization, expected revision, source and the original operation key. Duplicate approval reuses the recorded decision. After a lost acknowledgement the host queries the receiver by the stable key and checks revision, citation and statement before acknowledging. An absent receipt leaves the attempt unresolved. Changes to source evidence and the decision to request more evidence require human review.
 
 ## Related repositories
 
@@ -23,4 +21,4 @@ Exercise the crash between successful publication and recording the outcome. A c
 | [synaphe-persistence](https://github.com/black-belt-badger/synaphe-persistence) | Checkpoint storage implementations and adapter conformance tests |
 | [synaphe-demo](https://github.com/black-belt-badger/synaphe-demo) | Executables, application policy, business records and integration examples |
 
-See the [engine architecture](https://github.com/black-belt-badger/synaphe/blob/main/docs/developer/architecture/README.md) for the dependency diagrams. The libraries have no cross-repository build dependencies at this stage.
+See the [engine architecture](https://github.com/black-belt-badger/synaphe/blob/main/docs/developer/architecture/README.md) for the dependency diagrams. The verification command prints the locked package versions and Git revisions together with the demo revision.

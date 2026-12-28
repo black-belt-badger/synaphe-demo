@@ -32,13 +32,22 @@ library
 executable synaphe-demo
   main-is: Main.hs
   other-modules:
+      Bulletin
+      Review
       Paths_synaphe_demo
   hs-source-dirs:
       app
   ghc-options: -Wall -Werror
   build-depends:
       base >=4.20 && <5
+    , directory
+    , filepath
+    , sqlite-simple
+    , synaphe ==0.8.18.0
+    , synaphe-ai ==0.1.0.0
     , synaphe-demo
+    , synaphe-persistence ==0.1.0.0
+    , unix
   default-language: Haskell2010
 
 test-suite synaphe-demo-spec

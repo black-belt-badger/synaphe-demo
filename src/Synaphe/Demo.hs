@@ -3,7 +3,7 @@ module Synaphe.Demo (scenarios, summary) where
 scenarios :: [(String, String)]
 scenarios =
   [ ("fx", "Quote and order lifecycle with the workflow engine")
-  , ("agent", "Local Ollama tool loop without durable storage")
+  , ("agent", "Offline bulletin review with bounded AI and SQLite")
   , ("edgar", "Filing analysis with approval across a restart")
   ]
 

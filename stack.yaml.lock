@@ -3,7 +3,40 @@
 # For more information, please see the documentation at:
 #   https://docs.haskellstack.org/en/stable/topics/lock_files
 
-packages: []
+packages:
+- completed:
+    commit: bd9b4c8d0d788eae91d0a974f216bed00d169d89
+    git: https://github.com/black-belt-badger/synaphe.git
+    name: synaphe
+    pantry-tree:
+      sha256: 49d8ef2e65aa123944a2a6f280f5ab5a75eb6f9c24d4e35b24fbc891c9e55d19
+      size: 33055
+    version: 0.8.18.0
+  original:
+    commit: bd9b4c8d0d788eae91d0a974f216bed00d169d89
+    git: https://github.com/black-belt-badger/synaphe.git
+- completed:
+    commit: cece7879ab08b430ed7e52b1ca8b9d466a043563
+    git: https://github.com/black-belt-badger/synaphe-ai.git
+    name: synaphe-ai
+    pantry-tree:
+      sha256: de2a51a03d03b7566c0022a9d492f78f09237ca4168df3db58b561852a0f8db0
+      size: 3036
+    version: 0.1.0.0
+  original:
+    commit: cece7879ab08b430ed7e52b1ca8b9d466a043563
+    git: https://github.com/black-belt-badger/synaphe-ai.git
+- completed:
+    commit: 6a59c821349158fc8cab7ea7929e159c60883bc0
+    git: https://github.com/black-belt-badger/synaphe-persistence.git
+    name: synaphe-persistence
+    pantry-tree:
+      sha256: c1232efd8be122880ed60206f8cb4049e717fda855f5aa2fe093de40a3a72a83
+      size: 2987
+    version: 0.1.0.0
+  original:
+    commit: 6a59c821349158fc8cab7ea7929e159c60883bc0
+    git: https://github.com/black-belt-badger/synaphe-persistence.git
 snapshots:
 - completed:
     sha256: 41f9239dc333bda1509499cc8449dd196a10b2c78cb0a0ceed63a0eedb2bea2c
