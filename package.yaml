@@ -29,5 +29,12 @@ tests:
       - synaphe-demo
       - hspec
       - QuickCheck
+      - synaphe == 0.8.18.0
+      - synaphe-ai == 0.1.0.0
+      - synaphe-persistence == 0.1.0.0
+      - binary
+      - filepath
+      - sqlite-simple
+      - temporary
     build-tools:
       - hspec-discover:hspec-discover

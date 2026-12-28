@@ -5,7 +5,7 @@ packages:
   - .
 extra-deps:
   - git: https://github.com/black-belt-badger/synaphe.git
-    commit: bd9b4c8d0d788eae91d0a974f216bed00d169d89
+    commit: e573350d52ee4a36cca073205739bd1d38802bf7
   - git: https://github.com/black-belt-badger/synaphe-ai.git
     commit: cece7879ab08b430ed7e52b1ca8b9d466a043563
   - git: https://github.com/black-belt-badger/synaphe-persistence.git
