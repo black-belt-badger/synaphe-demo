@@ -19,3 +19,4 @@ jobs:
       - run: stack --system-ghc test
       - run: git diff --exit-code -- synaphe-demo.cabal stack.yaml.lock
       - run: stack --system-ghc run synaphe-demo -- --list
+      - run: verification/review.sh --system-ghc

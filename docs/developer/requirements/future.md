@@ -1,3 +1,3 @@
 # Future requirements
 
-Implement the [three examples](../architecture/README.md) as the library APIs become available. Verify the EDGAR approval survives a restart and document how publication retries are handled.
+FX and EDGAR remain prospective applications. Use the existing bulletin review as the regression for restart and duplicate approval when extending the demo.

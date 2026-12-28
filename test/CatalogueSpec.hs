@@ -7,7 +7,7 @@ import Test.QuickCheck (elements, forAll)
 
 spec :: Spec
 spec = describe "scenario catalogue" $ do
-  it "lists the three planned scenarios exactly once" $
+  it "lists the three scenarios exactly once" $
     map fst scenarios `shouldBe` ["fx", "agent", "edgar"]
   it "resolves each listed name to a distinct description" $ do
     let descriptions = map snd scenarios
